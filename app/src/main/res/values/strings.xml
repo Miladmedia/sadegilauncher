@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سادگی</string>
+    <string name="accessibility_service_description">این سرویس برای قفل کردن صفحه با دو ضربه روی فضای خالی و توقف اجباری برنامه‌های پس‌زمینه در حالت صرفه‌جویی حداکثری استفاده می‌شود.</string>
+</resources>
